@@ -1,9 +1,6 @@
-# confeitaria-sempre-doce-projeto-banco-de-dados
-projeto confeitaria
-
 # Projeto Banco de Dados
 **Nome do projeto:** Confeitaria Sempre Doce
-**Equipe de Desenvolvimento:** Natalia Gamero Scognamiglio
+**Equipe de Desenvolvimento:** Gabriel Menegon Cassano
 
 ## **1. Visão Geral do Sistema (Escopo)**
 
